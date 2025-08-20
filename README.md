@@ -72,12 +72,8 @@ En este proyecto se desarrolló un ecommerce aplicando HTML con una estructura s
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f97527f3-d4ff-44bd-827c-1cd43a2ade7e" />
 
+---
 
-
-
-
-
-
-
+## <p align="center"><a href="https://github.com/adnalotrebla741202">REGRESAR</a></p>
 
 
